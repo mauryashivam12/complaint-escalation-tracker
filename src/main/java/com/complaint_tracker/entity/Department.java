@@ -11,6 +11,7 @@ import lombok.*;
 @Builder
 @Table(name="departments")
 public class Department {
+    // Details about department  name of department.
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

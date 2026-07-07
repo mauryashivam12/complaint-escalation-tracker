@@ -43,6 +43,9 @@ A production-inspired Spring Boot REST API that manages customer complaints with
 4. Run the application
    mvn spring-boot:run
 
+### ER Diagram
+![ER Diagram](./docs/ER-Diagram.png)
+
 ## API Endpoints
 
 ### Departments
@@ -76,6 +79,8 @@ OPEN → ASSIGNED → IN_PROGRESS → RESOLVED
 ESCALATED (assigned to Manager)
 ↓ (SLA breached again)
 ESCALATED_L2 (assigned to Senior Manager)
+
+
 
 ## Author
 Shivam Maurya

@@ -13,6 +13,7 @@ import lombok.*;
 @Table(name="escalation_rule")
 
 public class EscalationRule {
+    //Defining the rules for escalation
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

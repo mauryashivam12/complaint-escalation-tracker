@@ -12,7 +12,7 @@ import lombok.*;
 @Builder
 @Table(name="agents")
 public class Agent {
-
+// Details of agent like name , email
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -23,11 +23,12 @@ public class Agent {
     @Column(nullable=false , unique = true)
     private String email;
 
+// Level of agent
     @Enumerated(EnumType.STRING)
     @Column(nullable=false)
     private AgentLevel level;
 
-    //--> relationships
+    //relationships --> More than one agent can belong to same department
     @ManyToOne
     @JoinColumn(nullable=false , name="department_id")
     private Department department;

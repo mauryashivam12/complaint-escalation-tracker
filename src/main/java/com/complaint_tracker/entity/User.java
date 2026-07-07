@@ -11,6 +11,7 @@ import lombok.*;
 @Builder
 @Table(name="users")
 public class User {
+    // Details of the user who generated complaint
     @Id
     @GeneratedValue(strategy= GenerationType.IDENTITY)
     private Long id;
